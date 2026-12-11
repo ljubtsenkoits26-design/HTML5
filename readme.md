@@ -11,4 +11,8 @@
  - ülesanne 8 [x]
  - ülesanne 9 [x]
  - ülesanne 10 [x]
+ - ülesanne 11 [x]
+ - bootstrap 01 [x]
+ - bootstrap 02 [x]
+ - bootstrap 03 [x]
 
