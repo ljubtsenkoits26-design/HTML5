@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harjutus 10</title>
+</head>
+<body>
+    <h1>Õpilase registreerimisvorm</h1>
+    <form method="get" action="#">
+    <fieldset>
+        <legend>Isikuandmed</legend>
+        <label for="enimi">Eesnimi</label><br>
+        <input type="text" name="enimi" id="enimi" placeholder="nt Jüri" maxlength="30">
+        <br>
+        <label for="pnimi">Perenimi</label><br>
+        <input type="text" name="pnimi" id="pnimi" placeholder="nt Homenya" maxlength="30">
+        <br>
+        <label for="kp">Sünnikuupäev</label><br>
+        <input type="data" id="kp" name="kp" min="1950-01-01" max="2025-12-31" required>
+        <br>
+        <input type="radio" name="sugu">Mees
+        <input type="radio" name="sugu">Naine
+        <input type="radio" name="sugu">Muu
+        <button type="submit">Saada</button>
+        <button type="reset">Tühjenda</button>
+    </fieldset>
+    </form>
+</body>
+</html>
