@@ -8,4 +8,7 @@
  - ülesanne 5 [x]
  - ülesanne 6 [x]
  - ülesanne 7 [x]
+ - ülesanne 8 [x]
+ - ülesanne 9 [x]
+ - ülesanne 10 [x]
 
