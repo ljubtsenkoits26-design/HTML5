@@ -1,0 +1,79 @@
+/* üldine */
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #ededed;
+}
+/* kogus */
+.container{
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+
+}
+
+/* Päis */
+.header{
+    background-color: #grey;
+    color: #black;
+    line-height: 100px;
+    padding-left: 20px;
+}
+
+.nav{
+    background-color: black;
+    display: block;
+    list-style-type: none;
+    height: 60px;
+    padding-left: 60px;
+}
+
+.nav li{
+    float: left;
+    padding-left: 20px;
+}
+
+.nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav a:hover{
+    text-decoration: underline;
+    color: grey;
+}
+
+/* Sisu*/
+
+.content{
+    background-color: rgb(174, 179, 179);
+}
+
+.content{
+    padding: 20px;
+    line-height: 28px;
+}
+
+h2, p{
+    margin: 20px;
+}
+
+.content img{
+    width: 100%;
+}
+
+.content ul {
+    margin-left: 20px;
+}
+
+
+/* Jalus */
+.footer{
+    background-color: black;
+    color: #fff;
+    line-height: 100px;
+}
